@@ -1,0 +1,66 @@
+html,body{
+    height: 100%;
+    width:100%;
+}
+body{
+    background-image: url(track.png.png) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.racers{
+    position:absolute;
+    width: 200px;
+    height:200px;
+}
+
+#racer1{
+    bottom:150px;
+    animation-name:animation_racer1_and_jump;
+    animation-duration: 6s;
+    animation-timing-function: linear;
+    animation-delay:0s;
+    animation-iteration-count: 4;
+    animation-direction:normal;
+
+
+}
+
+#racer2{
+    bottom: 30px;
+    animation-name:animation_racer2_and_jump;
+    animation-duration: 7s;
+    animation-timing-function: linear;
+    animation-delay:0s;
+    animation-iteration-count: 4;
+    animation-direction:normal;
+
+}
+
+@keyframes animation_racer1_and_jump{
+    0% { transform: translate(0,0);}
+    40% { transform: translate(36vw,0);}
+    50% { transform: translate(45vw,-50px);}
+    70% { transform: translate(54vw,0);}
+    100% { transform: translate(170vw,0);}
+
+}
+
+
+@keyframes animation_racer2_and_jump{
+    0% { transform: translate(0,0);}
+    40% { transform: translate(36vw,0);}
+    50% { transform: translate(45vw,-50px);}
+    70% { transform: translate(54vw,0);}
+    100% { transform: translate(90vw,0);}
+
+}
+#finish_flag{
+    position: absolute;
+    height:150px;
+    width: 150px;
+    right:50px;
+    bottom:290px;
+}
